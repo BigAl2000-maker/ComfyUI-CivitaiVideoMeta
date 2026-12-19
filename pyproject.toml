@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-civitaivideometa"
+description = "Writes Civitai-readable metadata (prompt, settings, model and LoRA hashes, workflow) into videos saved by VHS Video Combine, including the -audio.mp4."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/BigAl2000-maker/ComfyUI-CivitaiVideoMeta"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Civitai Video Metadata"
+Icon = ""
